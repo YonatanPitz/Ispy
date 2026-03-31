@@ -1,0 +1,65 @@
+{
+  "id": "superheroes",
+  "title": "Hero City",
+  "theme": "Superheroes",
+  "difficulty": "medium",
+  "imagePath": "/scenes/superheroes.svg",
+  "imageWidth": 2048,
+  "imageHeight": 1365,
+  "objects": [
+    {
+      "id": "flying-hero",
+      "name": "flying hero",
+      "hint": "Up in the sky! Is it a bird? Is it a plane?",
+      "x": 45,
+      "y": 8,
+      "width": 12,
+      "height": 14
+    },
+    {
+      "id": "shield",
+      "name": "hero's shield",
+      "hint": "It's round, shiny, and protects the hero!",
+      "x": 20,
+      "y": 45,
+      "width": 8,
+      "height": 10
+    },
+    {
+      "id": "villain",
+      "name": "sneaky villain",
+      "hint": "I'm hiding behind a building planning something!",
+      "x": 80,
+      "y": 35,
+      "width": 10,
+      "height": 18
+    },
+    {
+      "id": "cape",
+      "name": "lost cape",
+      "hint": "A hero dropped this red cloth while flying!",
+      "x": 55,
+      "y": 65,
+      "width": 10,
+      "height": 12
+    },
+    {
+      "id": "cat",
+      "name": "cat in a tree",
+      "hint": "Someone needs to be rescued from a branch!",
+      "x": 10,
+      "y": 25,
+      "width": 8,
+      "height": 10
+    },
+    {
+      "id": "robot",
+      "name": "friendly robot",
+      "hint": "Beep boop! I'm a mechanical hero helper!",
+      "x": 35,
+      "y": 70,
+      "width": 10,
+      "height": 15
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "space",
+  "title": "Space Explorers",
+  "theme": "Outer Space",
+  "difficulty": "medium",
+  "imagePath": "/scenes/space.svg",
+  "imageWidth": 2048,
+  "imageHeight": 1365,
+  "objects": [
+    {
+      "id": "astronaut",
+      "name": "floating astronaut",
+      "hint": "I'm wearing a big white suit and waving hello!",
+      "x": 30,
+      "y": 25,
+      "width": 10,
+      "height": 16
+    },
+    {
+      "id": "alien",
+      "name": "friendly alien",
+      "hint": "I'm green and have big eyes! Take me to your leader!",
+      "x": 70,
+      "y": 50,
+      "width": 10,
+      "height": 14
+    },
+    {
+      "id": "rocket",
+      "name": "red rocket",
+      "hint": "3, 2, 1... blast off! I zoom through the stars!",
+      "x": 80,
+      "y": 15,
+      "width": 10,
+      "height": 18
+    },
+    {
+      "id": "saturn",
+      "name": "ringed planet",
+      "hint": "I'm a planet wearing a hula hoop!",
+      "x": 15,
+      "y": 10,
+      "width": 14,
+      "height": 14
+    },
+    {
+      "id": "ufo",
+      "name": "flying saucer",
+      "hint": "I look like a glowing frisbee in the sky!",
+      "x": 50,
+      "y": 60,
+      "width": 12,
+      "height": 8
+    },
+    {
+      "id": "space-dog",
+      "name": "space dog",
+      "hint": "Woof! I'm the first pup in outer space!",
+      "x": 45,
+      "y": 40,
+      "width": 8,
+      "height": 10
+    }
+  ]
+}

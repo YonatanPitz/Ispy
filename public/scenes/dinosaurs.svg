@@ -1,0 +1,424 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1365">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87CEEB"/>
+      <stop offset="40%" stop-color="#b0e0f0"/>
+      <stop offset="100%" stop-color="#d4f0d4"/>
+    </linearGradient>
+    <linearGradient id="mountain1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b7b5a"/>
+      <stop offset="100%" stop-color="#4a5a3a"/>
+    </linearGradient>
+    <linearGradient id="mountain2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a8a6a"/>
+      <stop offset="100%" stop-color="#5a6a4a"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a8a3a"/>
+      <stop offset="100%" stop-color="#3a6a2a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="2048" height="1365" fill="url(#sky)"/>
+
+  <!-- Clouds -->
+  <g opacity="0.7" fill="white">
+    <ellipse cx="200" cy="80" rx="80" ry="30"/>
+    <ellipse cx="250" cy="70" rx="60" ry="25"/>
+    <ellipse cx="160" cy="75" rx="50" ry="20"/>
+  </g>
+  <g opacity="0.6" fill="white">
+    <ellipse cx="700" cy="120" rx="90" ry="32"/>
+    <ellipse cx="760" cy="110" rx="65" ry="28"/>
+    <ellipse cx="650" cy="115" rx="55" ry="22"/>
+  </g>
+  <g opacity="0.5" fill="white">
+    <ellipse cx="1300" cy="90" rx="70" ry="28"/>
+    <ellipse cx="1350" cy="82" rx="55" ry="22"/>
+  </g>
+  <g opacity="0.45" fill="white">
+    <ellipse cx="1050" cy="150" rx="60" ry="22"/>
+    <ellipse cx="1090" cy="142" rx="45" ry="18"/>
+  </g>
+
+  <!-- Far mountains -->
+  <polygon points="0,500 200,250 400,480" fill="#8899aa" opacity="0.4"/>
+  <polygon points="300,500 550,200 800,480" fill="#7788aa" opacity="0.35"/>
+  <polygon points="600,500 850,280 1100,500" fill="#8899aa" opacity="0.4"/>
+  <polygon points="1000,500 1250,220 1500,490" fill="#7788aa" opacity="0.35"/>
+
+  <!-- Closer mountains -->
+  <polygon points="0,600 250,300 500,580" fill="url(#mountain1)"/>
+  <polygon points="400,600 700,320 1000,600" fill="url(#mountain2)"/>
+  <polygon points="1100,600 1350,350 1600,580" fill="url(#mountain1)"/>
+
+  <!-- Ground/valley -->
+  <path d="M0,600 Q200,570 400,590 Q600,610 800,580 Q1000,560 1200,590 Q1400,620 1600,580 Q1800,560 2048,600 L2048,1365 L0,1365 Z" fill="url(#ground)"/>
+  <path d="M0,650 Q300,630 600,660 Q900,680 1200,650 Q1500,630 1800,660 Q1900,670 2048,650 L2048,1365 L0,1365 Z" fill="#4a7a2a" opacity="0.6"/>
+
+  <!-- River -->
+  <path d="M800,600 Q750,700 780,800 Q810,900 770,1000 Q740,1100 780,1200 Q800,1300 790,1365" fill="none" stroke="#4a9adb" stroke-width="40" opacity="0.6"/>
+  <path d="M800,600 Q750,700 780,800 Q810,900 770,1000 Q740,1100 780,1200 Q800,1300 790,1365" fill="none" stroke="#6ab4eb" stroke-width="25" opacity="0.4"/>
+
+  <!-- Ferns and bushes -->
+  <g fill="#2d7a20" opacity="0.7">
+    <ellipse cx="100" cy="700" rx="40" ry="25"/>
+    <ellipse cx="130" cy="710" rx="35" ry="20"/>
+    <ellipse cx="70" cy="705" rx="30" ry="18"/>
+  </g>
+  <g fill="#3a8a30" opacity="0.6">
+    <ellipse cx="500" cy="650" rx="35" ry="22"/>
+    <ellipse cx="530" cy="660" rx="30" ry="18"/>
+  </g>
+  <g fill="#2d7a20" opacity="0.7">
+    <ellipse cx="1600" cy="680" rx="38" ry="24"/>
+    <ellipse cx="1640" cy="690" rx="32" ry="20"/>
+  </g>
+  <g fill="#3a8a30" opacity="0.65">
+    <ellipse cx="1900" cy="720" rx="45" ry="28"/>
+    <ellipse cx="1940" cy="730" rx="35" ry="22"/>
+  </g>
+
+  <!-- Palm trees -->
+  <g transform="translate(200,500)">
+    <rect x="-8" y="0" width="16" height="180" rx="5" fill="#8B6914"/>
+    <path d="M0,0 Q-60,-30 -100,-10" stroke="#2d8a20" stroke-width="8" fill="none"/>
+    <path d="M0,0 Q-50,-50 -80,-40" stroke="#3a9a30" stroke-width="7" fill="none"/>
+    <path d="M0,0 Q60,-30 100,-10" stroke="#2d8a20" stroke-width="8" fill="none"/>
+    <path d="M0,0 Q50,-50 80,-40" stroke="#3a9a30" stroke-width="7" fill="none"/>
+    <path d="M0,0 Q-10,-60 -20,-80" stroke="#2d8a20" stroke-width="7" fill="none"/>
+    <path d="M0,0 Q10,-60 20,-80" stroke="#3a9a30" stroke-width="6" fill="none"/>
+    <circle cx="-5" cy="8" r="6" fill="#6a4a10"/>
+    <circle cx="8" cy="5" r="6" fill="#5a3a08"/>
+  </g>
+
+  <g transform="translate(1050,530)">
+    <rect x="-7" y="0" width="14" height="150" rx="4" fill="#8B6914"/>
+    <path d="M0,0 Q-55,-25 -90,-8" stroke="#2d8a20" stroke-width="7" fill="none"/>
+    <path d="M0,0 Q55,-25 90,-8" stroke="#2d8a20" stroke-width="7" fill="none"/>
+    <path d="M0,0 Q-8,-55 -15,-70" stroke="#3a9a30" stroke-width="6" fill="none"/>
+    <path d="M0,0 Q8,-55 15,-70" stroke="#3a9a30" stroke-width="6" fill="none"/>
+    <path d="M0,0 Q-45,-45 -70,-35" stroke="#3a9a30" stroke-width="6" fill="none"/>
+    <circle cx="0" cy="8" r="5" fill="#6a4a10"/>
+  </g>
+
+  <g transform="translate(1800,520)">
+    <rect x="-7" y="0" width="14" height="160" rx="4" fill="#8B6914"/>
+    <path d="M0,0 Q-55,-25 -90,-8" stroke="#2d8a20" stroke-width="7" fill="none"/>
+    <path d="M0,0 Q55,-25 90,-8" stroke="#2d8a20" stroke-width="7" fill="none"/>
+    <path d="M0,0 Q-8,-55 -15,-70" stroke="#3a9a30" stroke-width="6" fill="none"/>
+    <path d="M0,0 Q8,-55 15,-70" stroke="#3a9a30" stroke-width="6" fill="none"/>
+  </g>
+
+  <!-- Fern patches -->
+  <g opacity="0.7">
+    <path d="M600,750 Q590,720 580,700 Q570,720 560,740" stroke="#4a9a30" stroke-width="3" fill="none"/>
+    <path d="M610,750 Q615,715 620,695 Q625,715 630,735" stroke="#4a9a30" stroke-width="3" fill="none"/>
+  </g>
+  <g opacity="0.6">
+    <path d="M1100,700 Q1090,670 1080,650" stroke="#4a9a30" stroke-width="3" fill="none"/>
+    <path d="M1110,700 Q1115,665 1120,645" stroke="#5aaa40" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Rocks scattered -->
+  <ellipse cx="350" cy="880" rx="40" ry="22" fill="#7a7a6a"/>
+  <ellipse cx="950" cy="750" rx="30" ry="18" fill="#8a8a7a"/>
+  <ellipse cx="1300" cy="850" rx="35" ry="20" fill="#6a6a5a"/>
+  <ellipse cx="1750" cy="900" rx="28" ry="15" fill="#7a7a6a"/>
+  <ellipse cx="500" cy="1000" rx="45" ry="25" fill="#8a8a7a"/>
+  <ellipse cx="1500" cy="1050" rx="50" ry="28" fill="#6a6a5a"/>
+
+  <!-- Small plants -->
+  <g fill="#3a8a20" opacity="0.5">
+    <ellipse cx="400" cy="950" rx="20" ry="12"/>
+    <ellipse cx="1200" cy="920" rx="18" ry="10"/>
+    <ellipse cx="1650" cy="1000" rx="22" ry="14"/>
+    <ellipse cx="100" cy="1100" rx="25" ry="15"/>
+  </g>
+
+  <!-- Ground texture patches -->
+  <ellipse cx="300" cy="1100" rx="80" ry="30" fill="#5a9a3a" opacity="0.3"/>
+  <ellipse cx="900" cy="1200" rx="100" ry="35" fill="#4a8a2a" opacity="0.25"/>
+  <ellipse cx="1500" cy="1150" rx="90" ry="32" fill="#5a9a3a" opacity="0.3"/>
+
+  <!-- Flowers -->
+  <circle cx="450" cy="830" r="6" fill="#ff6688"/>
+  <circle cx="450" cy="830" r="3" fill="#ffdd44"/>
+  <circle cx="1050" cy="780" r="5" fill="#ff88aa"/>
+  <circle cx="1050" cy="780" r="2.5" fill="#ffdd44"/>
+  <circle cx="1700" cy="850" r="6" fill="#ff6688"/>
+  <circle cx="1700" cy="850" r="3" fill="#ffdd44"/>
+  <circle cx="250" cy="950" r="5" fill="#aa77ff"/>
+  <circle cx="250" cy="950" r="2.5" fill="#ffee55"/>
+  <circle cx="600" cy="1100" r="5" fill="#ff88cc"/>
+  <circle cx="600" cy="1100" r="2.5" fill="#ffee55"/>
+  <circle cx="1850" cy="1050" r="5" fill="#ff6688"/>
+  <circle cx="1850" cy="1050" r="2.5" fill="#ffdd44"/>
+
+  <!-- Dragonflies -->
+  <g opacity="0.5">
+    <line x1="650" y1="400" x2="670" y2="400" stroke="#44aaff" stroke-width="2"/>
+    <ellipse cx="660" cy="400" rx="12" ry="4" fill="#88ddff" opacity="0.4"/>
+  </g>
+  <g opacity="0.4">
+    <line x1="1400" y1="350" x2="1420" y2="350" stroke="#44aaff" stroke-width="2"/>
+    <ellipse cx="1410" cy="350" rx="10" ry="3" fill="#88ddff" opacity="0.4"/>
+  </g>
+
+  <!-- Footprints -->
+  <g opacity="0.25" fill="#3a6a2a">
+    <ellipse cx="600" cy="950" rx="12" ry="18"/>
+    <circle cx="595" cy="930" r="5"/>
+    <circle cx="605" cy="928" r="5"/>
+    <circle cx="613" cy="933" r="4"/>
+  </g>
+  <g opacity="0.2" fill="#3a6a2a">
+    <ellipse cx="650" cy="980" rx="12" ry="18"/>
+    <circle cx="645" cy="960" r="5"/>
+    <circle cx="655" cy="958" r="5"/>
+    <circle cx="663" cy="963" r="4"/>
+  </g>
+
+  <!-- Mushrooms -->
+  <g transform="translate(1150,900)">
+    <rect x="-3" y="5" width="6" height="12" fill="#e8d8b8"/>
+    <ellipse cx="0" cy="5" rx="12" ry="8" fill="#dd4444"/>
+    <circle cx="-4" cy="2" r="2" fill="#ffeeee" opacity="0.7"/>
+    <circle cx="5" cy="3" r="1.5" fill="#ffeeee" opacity="0.7"/>
+  </g>
+  <g transform="translate(400,1050)">
+    <rect x="-2" y="4" width="4" height="10" fill="#e8d8b8"/>
+    <ellipse cx="0" cy="4" rx="9" ry="6" fill="#cc3333"/>
+    <circle cx="-3" cy="2" r="1.5" fill="#ffeeee" opacity="0.7"/>
+  </g>
+
+  <!-- Bones on ground -->
+  <g transform="translate(1000,1100)" opacity="0.5">
+    <rect x="0" y="0" width="40" height="6" rx="3" fill="#f0e8d0"/>
+    <circle cx="0" cy="3" r="5" fill="#f0e8d0"/>
+    <circle cx="40" cy="3" r="5" fill="#f0e8d0"/>
+  </g>
+  <g transform="translate(200,1200)" opacity="0.4">
+    <rect x="0" y="0" width="30" height="5" rx="2.5" fill="#e8e0c8"/>
+    <circle cx="0" cy="2.5" r="4" fill="#e8e0c8"/>
+    <circle cx="30" cy="2.5" r="4" fill="#e8e0c8"/>
+  </g>
+
+  <!-- Flying birds -->
+  <g opacity="0.3" stroke="#444" stroke-width="2" fill="none">
+    <path d="M1550,200 Q1555,195 1560,200 Q1565,195 1570,200"/>
+    <path d="M1580,210 Q1585,205 1590,210 Q1595,205 1600,210"/>
+    <path d="M1560,220 Q1565,215 1570,220"/>
+  </g>
+
+  <!-- ==================== FINDABLE OBJECTS ==================== -->
+
+  <!-- 1. T-REX: x=60% y=20% w=16% h=25% => x=1229 y=273 w=328 h=341 -->
+  <g transform="translate(1229,273)">
+    <!-- Body -->
+    <ellipse cx="180" cy="180" rx="100" ry="70" fill="#4a8a30"/>
+    <ellipse cx="180" cy="175" rx="90" ry="62" fill="#5a9a40"/>
+    <!-- Tail -->
+    <path d="M280,180 Q320,170 350,200 Q370,220 380,200 Q390,180 400,190" stroke="#4a8a30" stroke-width="28" fill="none" stroke-linecap="round"/>
+    <!-- Neck -->
+    <path d="M110,160 Q90,120 80,80 Q75,50 85,30" stroke="#4a8a30" stroke-width="35" fill="none" stroke-linecap="round"/>
+    <path d="M110,160 Q90,120 80,80 Q75,50 85,30" stroke="#5a9a40" stroke-width="28" fill="none" stroke-linecap="round"/>
+    <!-- Head -->
+    <ellipse cx="70" cy="25" rx="55" ry="30" fill="#4a8a30"/>
+    <ellipse cx="65" cy="22" rx="48" ry="25" fill="#5a9a40"/>
+    <!-- Jaw -->
+    <path d="M20,30 Q40,55 80,50" fill="#4a8a30"/>
+    <!-- Teeth -->
+    <path d="M25,28 L28,38 L31,28 L34,38 L37,28 L40,38 L43,28 L46,38 L49,28 L52,38 L55,28 L58,38 L61,28 L64,38 L67,28" stroke="white" stroke-width="2" fill="none"/>
+    <!-- Eye -->
+    <circle cx="50" cy="12" r="10" fill="#ffffcc"/>
+    <circle cx="52" cy="12" r="6" fill="#cc3300"/>
+    <circle cx="53" cy="11" r="2" fill="black"/>
+    <!-- Nostril -->
+    <circle cx="22" cy="18" r="3" fill="#3a7a20"/>
+    <!-- Arms (tiny) -->
+    <path d="M130,150 Q115,165 120,180" stroke="#4a8a30" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M120,180 L115,188 M120,180 L125,188" stroke="#3a7a20" stroke-width="3" fill="none"/>
+    <path d="M140,155 Q125,170 130,185" stroke="#4a8a30" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <!-- Legs -->
+    <path d="M160,240 Q155,280 145,310 Q140,330 155,335" stroke="#4a8a30" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <path d="M200,240 Q205,280 195,310 Q190,330 205,335" stroke="#4a8a30" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <!-- Toes -->
+    <path d="M155,335 L145,340 M155,335 L155,342 M155,335 L165,340" stroke="#3a7a20" stroke-width="4" fill="none"/>
+    <path d="M205,335 L195,340 M205,335 L205,342 M205,335 L215,340" stroke="#3a7a20" stroke-width="4" fill="none"/>
+    <!-- Belly -->
+    <ellipse cx="175" cy="195" rx="60" ry="35" fill="#6aaa50" opacity="0.5"/>
+    <!-- Scales -->
+    <circle cx="150" cy="160" r="4" fill="#3a7a20" opacity="0.3"/>
+    <circle cx="200" cy="155" r="4" fill="#3a7a20" opacity="0.3"/>
+    <circle cx="175" cy="145" r="3" fill="#3a7a20" opacity="0.3"/>
+    <circle cx="220" cy="170" r="3" fill="#3a7a20" opacity="0.3"/>
+  </g>
+
+  <!-- 2. TRICERATOPS: x=15% y=50% w=14% h=18% => x=307 y=683 w=287 h=246 -->
+  <g transform="translate(307,683)">
+    <!-- Body -->
+    <ellipse cx="160" cy="140" rx="100" ry="65" fill="#cc8833"/>
+    <ellipse cx="160" cy="135" rx="90" ry="58" fill="#ddaa44"/>
+    <!-- Tail -->
+    <path d="M260,140 Q290,130 310,145 Q320,155 330,148" stroke="#cc8833" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <!-- Legs -->
+    <rect x="100" y="190" width="28" height="50" rx="8" fill="#cc8833"/>
+    <rect x="130" y="192" width="26" height="48" rx="7" fill="#bb7722"/>
+    <rect x="195" y="190" width="28" height="50" rx="8" fill="#cc8833"/>
+    <rect x="225" y="192" width="26" height="48" rx="7" fill="#bb7722"/>
+    <!-- Feet -->
+    <ellipse cx="114" cy="240" rx="18" ry="8" fill="#aa6622"/>
+    <ellipse cx="143" cy="240" rx="16" ry="7" fill="#aa6622"/>
+    <ellipse cx="209" cy="240" rx="18" ry="8" fill="#aa6622"/>
+    <ellipse cx="238" cy="240" rx="16" ry="7" fill="#aa6622"/>
+    <!-- Neck -->
+    <path d="M75,130 Q50,110 35,85" stroke="#cc8833" stroke-width="30" fill="none" stroke-linecap="round"/>
+    <!-- Frill -->
+    <path d="M50,65 Q25,20 50,0 Q75,-10 100,0 Q115,10 110,40 Q100,60 75,75" fill="#ddaa44" stroke="#bb8822" stroke-width="3"/>
+    <path d="M55,55 Q35,25 55,10 Q75,0 95,10 Q105,20 100,45" fill="#eebb55" opacity="0.5"/>
+    <!-- Frill dots -->
+    <circle cx="60" cy="20" r="5" fill="#cc8833" opacity="0.5"/>
+    <circle cx="80" cy="12" r="5" fill="#cc8833" opacity="0.5"/>
+    <circle cx="95" cy="25" r="4" fill="#cc8833" opacity="0.5"/>
+    <!-- Head -->
+    <ellipse cx="30" cy="80" rx="35" ry="25" fill="#ddaa44"/>
+    <!-- Horns -->
+    <path d="M35,60 L25,25 L40,55" fill="#f5e8c8" stroke="#d4c8a0" stroke-width="1"/>
+    <path d="M55,65 L55,30 L60,60" fill="#f5e8c8" stroke="#d4c8a0" stroke-width="1"/>
+    <path d="M10,85 L-15,80 L8,90" fill="#f5e8c8" stroke="#d4c8a0" stroke-width="1"/>
+    <!-- Eye -->
+    <circle cx="18" cy="75" r="8" fill="white"/>
+    <circle cx="16" cy="75" r="4" fill="#333"/>
+    <circle cx="15" cy="74" r="1.5" fill="white"/>
+    <!-- Beak -->
+    <path d="M-5,85 L-15,82 L-5,90" fill="#aa7722"/>
+    <!-- Body markings -->
+    <ellipse cx="160" cy="150" rx="65" ry="35" fill="#eebb55" opacity="0.4"/>
+    <circle cx="130" cy="125" r="5" fill="#bb8822" opacity="0.3"/>
+    <circle cx="180" cy="120" r="5" fill="#bb8822" opacity="0.3"/>
+  </g>
+
+  <!-- 3. PTERODACTYL: x=40% y=8% w=14% h=12% => x=819 y=109 w=287 h=164 -->
+  <g transform="translate(819,109)">
+    <!-- Wings -->
+    <path d="M143,80 Q80,40 20,20 Q10,15 5,30 Q15,35 30,40 Q60,55 100,70 Q80,60 40,50 Q20,45 10,55 Q30,55 60,65 Q100,80 143,85" fill="#8866aa" opacity="0.8"/>
+    <path d="M143,80 Q210,40 270,20 Q280,15 285,30 Q275,35 260,40 Q230,55 190,70 Q210,60 250,50 Q270,45 280,55 Q260,55 230,65 Q190,80 143,85" fill="#8866aa" opacity="0.8"/>
+    <!-- Wing veins -->
+    <path d="M143,82 Q100,65 50,40" stroke="#7755aa" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <path d="M143,82 Q100,70 60,55" stroke="#7755aa" stroke-width="1" fill="none" opacity="0.4"/>
+    <path d="M143,82 Q190,65 240,40" stroke="#7755aa" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <path d="M143,82 Q190,70 230,55" stroke="#7755aa" stroke-width="1" fill="none" opacity="0.4"/>
+    <!-- Body -->
+    <ellipse cx="143" cy="85" rx="30" ry="18" fill="#9977bb"/>
+    <ellipse cx="143" cy="83" rx="25" ry="15" fill="#aa88cc"/>
+    <!-- Neck and head -->
+    <path d="M125,78 Q115,65 105,55" stroke="#9977bb" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <ellipse cx="98" cy="50" rx="20" ry="12" fill="#9977bb"/>
+    <!-- Crest -->
+    <path d="M90,42 Q80,25 95,30 Q100,38 98,42" fill="#cc88ee"/>
+    <!-- Beak -->
+    <path d="M78,48 L60,52 L78,55" fill="#ddaa55"/>
+    <!-- Eye -->
+    <circle cx="90" cy="47" r="5" fill="white"/>
+    <circle cx="89" cy="47" r="2.5" fill="#333"/>
+    <!-- Tail -->
+    <path d="M170,90 Q200,100 220,115 Q230,120 225,130" stroke="#8866aa" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- Feet -->
+    <path d="M135,100 L130,120 L125,125 M130,120 L133,126" stroke="#9977bb" stroke-width="3" fill="none"/>
+    <path d="M152,100 L155,120 L160,125 M155,120 L152,126" stroke="#9977bb" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- 4. STEGOSAURUS: x=70% y=60% w=16% h=16% => x=1434 y=819 w=328 h=218 -->
+  <g transform="translate(1434,819)">
+    <!-- Body -->
+    <ellipse cx="170" cy="130" rx="110" ry="60" fill="#dd6644"/>
+    <ellipse cx="170" cy="125" rx="100" ry="52" fill="#ee7755"/>
+    <!-- Tail -->
+    <path d="M280,130 Q310,120 340,135 Q360,145 380,130 Q390,120 400,125" stroke="#dd6644" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <!-- Tail spikes -->
+    <path d="M380,120 L385,100 L390,118" fill="#cc5533" stroke="#aa4422" stroke-width="1"/>
+    <path d="M392,118 L400,98 L405,115" fill="#cc5533" stroke="#aa4422" stroke-width="1"/>
+    <!-- Neck -->
+    <path d="M70,120 Q40,100 20,80" stroke="#dd6644" stroke-width="28" fill="none" stroke-linecap="round"/>
+    <!-- Head -->
+    <ellipse cx="15" cy="72" rx="25" ry="18" fill="#ee7755"/>
+    <!-- Eye -->
+    <circle cx="5" cy="68" r="6" fill="white"/>
+    <circle cx="4" cy="68" r="3" fill="#333"/>
+    <!-- Mouth -->
+    <path d="M-8,78 Q0,82 8,78" stroke="#aa4422" stroke-width="2" fill="none"/>
+    <!-- Back plates -->
+    <path d="M90,70 L95,35 L105,68" fill="#cc5533" stroke="#aa4422" stroke-width="1.5"/>
+    <path d="M115,60 L125,20 L135,58" fill="#dd6644" stroke="#aa4422" stroke-width="1.5"/>
+    <path d="M145,55 L158,10 L170,53" fill="#cc5533" stroke="#aa4422" stroke-width="1.5"/>
+    <path d="M175,55 L190,15 L200,53" fill="#dd6644" stroke="#aa4422" stroke-width="1.5"/>
+    <path d="M210,58 L222,22 L232,56" fill="#cc5533" stroke="#aa4422" stroke-width="1.5"/>
+    <path d="M240,65 L250,35 L258,63" fill="#dd6644" stroke="#aa4422" stroke-width="1.5"/>
+    <path d="M265,75 L272,50 L278,73" fill="#cc5533" stroke="#aa4422" stroke-width="1.5"/>
+    <!-- Legs -->
+    <rect x="110" y="178" width="24" height="38" rx="6" fill="#dd6644"/>
+    <rect x="140" y="180" width="22" height="36" rx="5" fill="#cc5533"/>
+    <rect x="200" y="178" width="24" height="38" rx="6" fill="#dd6644"/>
+    <rect x="230" y="180" width="22" height="36" rx="5" fill="#cc5533"/>
+    <!-- Feet -->
+    <ellipse cx="122" cy="216" rx="16" ry="6" fill="#bb4422"/>
+    <ellipse cx="151" cy="216" rx="14" ry="5" fill="#bb4422"/>
+    <ellipse cx="212" cy="216" rx="16" ry="6" fill="#bb4422"/>
+    <ellipse cx="241" cy="216" rx="14" ry="5" fill="#bb4422"/>
+    <!-- Belly -->
+    <ellipse cx="170" cy="145" rx="70" ry="30" fill="#ff9977" opacity="0.4"/>
+    <!-- Spots -->
+    <circle cx="130" cy="115" r="5" fill="#cc5533" opacity="0.4"/>
+    <circle cx="180" cy="110" r="5" fill="#cc5533" opacity="0.4"/>
+    <circle cx="230" cy="118" r="4" fill="#cc5533" opacity="0.4"/>
+  </g>
+
+  <!-- 5. DINOSAUR EGG: x=35% y=78% w=8% h=10% => x=717 y=1065 w=164 h=137 -->
+  <g transform="translate(717,1065)">
+    <!-- Nest -->
+    <ellipse cx="82" cy="120" rx="75" ry="20" fill="#8a7040"/>
+    <path d="M10,115 Q20,105 35,115 Q50,100 65,112 Q80,100 95,112 Q110,100 125,112 Q140,105 155,115" stroke="#7a6030" stroke-width="6" fill="none"/>
+    <path d="M15,120 Q30,110 45,120 Q60,108 75,118 Q90,108 105,118 Q120,110 135,120 Q148,112 155,120" stroke="#6a5020" stroke-width="5" fill="none"/>
+    <!-- Egg -->
+    <ellipse cx="82" cy="80" rx="42" ry="52" fill="#f5f0e0"/>
+    <ellipse cx="82" cy="78" rx="38" ry="48" fill="#faf5e8"/>
+    <!-- Cracks -->
+    <path d="M75,50 L80,60 L72,68 L82,75" stroke="#d4c8a0" stroke-width="2" fill="none"/>
+    <path d="M90,55 L85,65 L92,70" stroke="#d4c8a0" stroke-width="1.5" fill="none"/>
+    <!-- Spots -->
+    <circle cx="70" cy="65" r="5" fill="#e8dcc0" opacity="0.6"/>
+    <circle cx="95" cy="80" r="4" fill="#e8dcc0" opacity="0.5"/>
+    <circle cx="75" cy="95" r="5" fill="#e8dcc0" opacity="0.6"/>
+    <circle cx="90" cy="60" r="3" fill="#e8dcc0" opacity="0.4"/>
+  </g>
+
+  <!-- 6. ERUPTING VOLCANO: x=85% y=5% w=12% h=20% => x=1741 y=68 w=246 h=273 -->
+  <g transform="translate(1741,68)">
+    <!-- Volcano body -->
+    <polygon points="123,273 0,273 40,120 65,60 80,30 100,0 120,10 145,50 170,100 210,200 246,273" fill="#6a4a3a"/>
+    <polygon points="123,273 15,273 50,130 70,70 85,35 100,8 115,15 140,55 165,110 200,210 235,273" fill="#7a5a4a"/>
+    <!-- Crater -->
+    <ellipse cx="100" cy="15" rx="30" ry="12" fill="#4a2a1a"/>
+    <ellipse cx="100" cy="15" rx="22" ry="8" fill="#ff4400" opacity="0.8"/>
+    <!-- Lava flow -->
+    <path d="M88,15 Q85,40 80,70 Q78,90 82,110 Q85,130 80,160" stroke="#ff4400" stroke-width="12" fill="none" opacity="0.8"/>
+    <path d="M88,15 Q85,40 80,70 Q78,90 82,110 Q85,130 80,160" stroke="#ff8800" stroke-width="8" fill="none" opacity="0.7"/>
+    <path d="M112,15 Q115,45 118,75 Q120,100 115,130" stroke="#ff4400" stroke-width="10" fill="none" opacity="0.7"/>
+    <path d="M112,15 Q115,45 118,75 Q120,100 115,130" stroke="#ff8800" stroke-width="6" fill="none" opacity="0.6"/>
+    <!-- Eruption plume -->
+    <ellipse cx="100" cy="-20" rx="35" ry="25" fill="#888" opacity="0.5"/>
+    <ellipse cx="90" cy="-40" rx="40" ry="28" fill="#999" opacity="0.4"/>
+    <ellipse cx="105" cy="-55" rx="45" ry="30" fill="#aaa" opacity="0.3"/>
+    <!-- Flying rocks -->
+    <circle cx="65" cy="-10" r="5" fill="#5a3a2a"/>
+    <circle cx="130" cy="-25" r="4" fill="#6a4a3a"/>
+    <circle cx="80" cy="-45" r="3" fill="#5a3a2a"/>
+    <circle cx="120" cy="-50" r="4" fill="#6a4a3a"/>
+    <!-- Sparks -->
+    <circle cx="90" cy="-5" r="3" fill="#ff6600" opacity="0.7"/>
+    <circle cx="110" cy="-15" r="3" fill="#ffaa00" opacity="0.6"/>
+    <circle cx="95" cy="-30" r="2" fill="#ff4400" opacity="0.7"/>
+  </g>
+</svg>

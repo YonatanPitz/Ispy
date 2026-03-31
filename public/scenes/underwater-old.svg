@@ -1,0 +1,393 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1365">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a3d6b"/>
+      <stop offset="40%" stop-color="#0e6faa"/>
+      <stop offset="70%" stop-color="#1a8fc4"/>
+      <stop offset="100%" stop-color="#2eb5e0"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8c872"/>
+      <stop offset="100%" stop-color="#c4a44a"/>
+    </linearGradient>
+    <radialGradient id="bubble" cx="35%" cy="35%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.6)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.05)"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ocean background -->
+  <rect width="2048" height="1365" fill="url(#ocean)"/>
+
+  <!-- Light rays from surface -->
+  <polygon points="300,0 450,650 200,650" fill="rgba(255,255,200,0.05)"/>
+  <polygon points="650,0 800,600 550,600" fill="rgba(255,255,200,0.04)"/>
+  <polygon points="1050,0 1200,550 950,550" fill="rgba(255,255,200,0.05)"/>
+  <polygon points="1450,0 1600,600 1350,600" fill="rgba(255,255,200,0.04)"/>
+  <polygon points="1750,0 1880,500 1650,500" fill="rgba(255,255,200,0.035)"/>
+
+  <!-- Sandy ocean floor -->
+  <path d="M0,1100 Q200,1080 400,1095 Q600,1110 800,1090 Q1000,1070 1200,1095 Q1400,1115 1600,1090 Q1800,1070 2048,1100 L2048,1365 L0,1365 Z" fill="url(#sand)"/>
+  <path d="M0,1120 Q300,1105 500,1115 Q700,1125 900,1110 Q1100,1095 1300,1115 Q1500,1130 1700,1110 Q1900,1095 2048,1120 L2048,1365 L0,1365 Z" fill="#d4b060" opacity="0.5"/>
+
+  <!-- Sand ripples -->
+  <path d="M100,1200 Q200,1190 300,1200 Q400,1210 500,1200" stroke="#c49a3a" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M600,1250 Q750,1240 900,1250 Q1050,1260 1200,1250" stroke="#c49a3a" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M1300,1220 Q1450,1210 1600,1220 Q1750,1230 1900,1220" stroke="#c49a3a" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M200,1280 Q350,1270 500,1280" stroke="#c49a3a" stroke-width="1.5" fill="none" opacity="0.3"/>
+  <path d="M800,1300 Q950,1290 1100,1300" stroke="#c49a3a" stroke-width="1.5" fill="none" opacity="0.3"/>
+
+  <!-- Background coral reef - far left -->
+  <path d="M50,1100 Q60,950 80,900 Q100,850 90,800 Q120,780 110,750 Q130,720 100,700" stroke="#d4426e" stroke-width="18" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M130,1100 Q140,970 160,920 Q180,870 170,830 Q190,800 175,770" stroke="#c73860" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Coral formations mid-left -->
+  <path d="M350,1095 Q360,1000 380,960 Q400,920 420,870 Q440,830 430,800" stroke="#ff6b9d" stroke-width="12" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M370,1095 Q390,980 420,930 Q450,880 470,840" stroke="#e84580" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Brain coral -->
+  <ellipse cx="550" cy="1080" rx="50" ry="35" fill="#f0a050"/>
+  <path d="M510,1075 Q530,1065 550,1075 Q570,1085 590,1075" stroke="#d08030" stroke-width="2" fill="none"/>
+  <path d="M515,1085 Q535,1095 555,1085 Q575,1075 595,1085" stroke="#d08030" stroke-width="2" fill="none"/>
+  <path d="M520,1068 Q540,1058 560,1068" stroke="#d08030" stroke-width="1.5" fill="none"/>
+
+  <!-- Tall seaweed patches -->
+  <g opacity="0.8">
+    <path d="M150,1100 Q140,1000 160,920 Q150,840 170,780 Q160,720 180,680" stroke="#2d8f4e" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M170,1100 Q180,1010 160,940 Q170,870 155,810 Q165,750 150,700" stroke="#3aad5e" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M185,1100 Q195,1020 180,960 Q190,900 175,850" stroke="#45c26a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g opacity="0.8">
+    <path d="M900,1090 Q890,1000 910,930 Q900,860 920,800 Q910,740 930,690" stroke="#2d8f4e" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path d="M920,1090 Q930,1010 915,950 Q925,890 910,830 Q920,770 905,720" stroke="#3aad5e" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g opacity="0.7">
+    <path d="M1700,1090 Q1690,1000 1710,940 Q1700,880 1720,830 Q1710,780 1730,740" stroke="#2a7a44" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M1720,1090 Q1730,1010 1715,960 Q1725,900 1710,850" stroke="#35a055" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g opacity="0.6">
+    <path d="M480,1095 Q470,1020 490,970 Q480,920 500,880" stroke="#3aad5e" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M1350,1100 Q1340,1030 1360,980 Q1350,930 1370,890 Q1360,850 1380,810" stroke="#2d8f4e" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M1900,1100 Q1890,1040 1910,990 Q1900,940 1920,900" stroke="#45c26a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Fan coral -->
+  <g transform="translate(750,950)">
+    <path d="M0,140 L0,80 Q-40,40 -60,0 Q-30,30 0,50 Q30,30 60,0 Q40,40 0,80" fill="#ff4466" opacity="0.7"/>
+    <line x1="0" y1="140" x2="0" y2="50" stroke="#cc2244" stroke-width="3"/>
+    <line x1="0" y1="80" x2="-30" y2="40" stroke="#cc2244" stroke-width="2"/>
+    <line x1="0" y1="80" x2="30" y2="40" stroke="#cc2244" stroke-width="2"/>
+  </g>
+
+  <!-- Another fan coral -->
+  <g transform="translate(1550,980)">
+    <path d="M0,120 L0,60 Q-35,25 -50,0 Q-25,20 0,35 Q25,20 50,0 Q35,25 0,60" fill="#e87020" opacity="0.6"/>
+    <line x1="0" y1="120" x2="0" y2="35" stroke="#c05010" stroke-width="3"/>
+  </g>
+
+  <!-- Tube coral -->
+  <g transform="translate(1100,1020)">
+    <rect x="-5" y="0" width="10" height="70" rx="5" fill="#f5d040"/>
+    <circle cx="0" cy="0" r="8" fill="#ffe060"/>
+    <rect x="15" y="10" width="10" height="60" rx="5" fill="#f5c030"/>
+    <circle cx="20" cy="10" r="8" fill="#ffd050"/>
+    <rect x="-20" y="15" width="10" height="55" rx="5" fill="#f5d040"/>
+    <circle cx="-15" cy="15" r="7" fill="#ffe060"/>
+  </g>
+
+  <!-- Small rocks -->
+  <ellipse cx="200" cy="1140" rx="25" ry="12" fill="#9a8a5a"/>
+  <ellipse cx="650" cy="1130" rx="30" ry="15" fill="#8a7a50"/>
+  <ellipse cx="1000" cy="1150" rx="20" ry="10" fill="#a89a60"/>
+  <ellipse cx="1400" cy="1135" rx="35" ry="14" fill="#9a8a5a"/>
+  <ellipse cx="1800" cy="1145" rx="22" ry="11" fill="#8a7a50"/>
+  <ellipse cx="500" cy="1160" rx="18" ry="9" fill="#8a7a50"/>
+
+  <!-- Shells -->
+  <g transform="translate(300,1130)">
+    <path d="M0,0 Q8,-12 16,0 Q8,-4 0,0" fill="#f5e0c0"/>
+    <line x1="8" y1="-10" x2="3" y2="0" stroke="#d4c0a0" stroke-width="1"/>
+    <line x1="8" y1="-10" x2="8" y2="0" stroke="#d4c0a0" stroke-width="1"/>
+    <line x1="8" y1="-10" x2="13" y2="0" stroke="#d4c0a0" stroke-width="1"/>
+  </g>
+  <g transform="translate(1150,1140)">
+    <ellipse cx="0" cy="0" rx="10" ry="6" fill="#f0d0a0"/>
+    <path d="M-10,0 Q0,-8 10,0" stroke="#c4a070" stroke-width="1" fill="none"/>
+  </g>
+  <g transform="translate(800,1120)">
+    <path d="M0,0 Q6,-10 12,0 Q6,-3 0,0" fill="#ffe8d0"/>
+  </g>
+  <g transform="translate(1650,1150)">
+    <path d="M0,0 C5,-15 20,-15 20,0 C15,-5 5,-5 0,0" fill="#f5dbb5"/>
+  </g>
+
+  <!-- Small background fish -->
+  <g opacity="0.5">
+    <g transform="translate(100,300)">
+      <ellipse cx="0" cy="0" rx="12" ry="6" fill="#7799cc"/>
+      <polygon points="12,-5 20,0 12,5" fill="#6688bb"/>
+    </g>
+    <g transform="translate(1900,200)">
+      <ellipse cx="0" cy="0" rx="10" ry="5" fill="#88aadd"/>
+      <polygon points="10,-4 17,0 10,4" fill="#7799cc"/>
+    </g>
+    <g transform="translate(300,500)">
+      <ellipse cx="0" cy="0" rx="11" ry="5" fill="#aabb77"/>
+      <polygon points="11,-4 18,0 11,4" fill="#99aa66"/>
+    </g>
+    <g transform="translate(1600,400)">
+      <ellipse cx="0" cy="0" rx="10" ry="5" fill="#cc8866"/>
+      <polygon points="10,-4 17,0 10,4" fill="#bb7755"/>
+    </g>
+  </g>
+
+  <!-- More small fish -->
+  <g opacity="0.4">
+    <g transform="translate(500,200)">
+      <ellipse cx="0" cy="0" rx="8" ry="4" fill="#99ccee"/>
+      <polygon points="8,-3 14,0 8,3" fill="#88bbdd"/>
+    </g>
+    <g transform="translate(1300,300)">
+      <ellipse cx="0" cy="0" rx="9" ry="4" fill="#ddaa55"/>
+      <polygon points="9,-3 15,0 9,3" fill="#cc9944"/>
+    </g>
+    <g transform="translate(700,600)">
+      <ellipse cx="0" cy="0" rx="8" ry="4" fill="#ee9988"/>
+      <polygon points="8,-3 14,0 8,3" fill="#dd8877"/>
+    </g>
+    <g transform="translate(1800,600)">
+      <ellipse cx="0" cy="0" rx="9" ry="5" fill="#77ccaa"/>
+      <polygon points="9,-4 15,0 9,4" fill="#66bb99"/>
+    </g>
+    <g transform="translate(400,750)">
+      <ellipse cx="0" cy="0" rx="7" ry="3" fill="#bbaadd"/>
+      <polygon points="7,-3 12,0 7,3" fill="#aa99cc"/>
+    </g>
+  </g>
+
+  <!-- School of tiny fish -->
+  <g opacity="0.35" fill="#a0d0f0">
+    <ellipse cx="1650" cy="150" rx="5" ry="3"/><ellipse cx="1670" cy="140" rx="5" ry="3"/>
+    <ellipse cx="1690" cy="155" rx="5" ry="3"/><ellipse cx="1660" cy="165" rx="5" ry="3"/>
+    <ellipse cx="1680" cy="170" rx="5" ry="3"/><ellipse cx="1700" cy="145" rx="5" ry="3"/>
+    <ellipse cx="1645" cy="180" rx="5" ry="3"/><ellipse cx="1710" cy="165" rx="5" ry="3"/>
+  </g>
+
+  <!-- Bubbles scattered -->
+  <circle cx="180" cy="650" r="8" fill="url(#bubble)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="195" cy="600" r="5" fill="url(#bubble)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="170" cy="560" r="6" fill="url(#bubble)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <circle cx="500" cy="400" r="7" fill="url(#bubble)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="510" cy="350" r="4" fill="url(#bubble)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="850" cy="500" r="9" fill="url(#bubble)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="840" cy="440" r="5" fill="url(#bubble)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="1200" cy="300" r="6" fill="url(#bubble)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <circle cx="1450" cy="550" r="8" fill="url(#bubble)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="1460" cy="490" r="5" fill="url(#bubble)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="1750" cy="350" r="7" fill="url(#bubble)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="600" cy="150" r="4" fill="url(#bubble)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="1000" cy="250" r="6" fill="url(#bubble)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="300" cy="850" r="5" fill="url(#bubble)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="1300" cy="700" r="7" fill="url(#bubble)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <circle cx="950" cy="150" r="5" fill="url(#bubble)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="1600" cy="250" r="6" fill="url(#bubble)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+
+  <!-- Anemone -->
+  <g transform="translate(1050,1060)">
+    <ellipse cx="0" cy="20" rx="30" ry="10" fill="#8b4080"/>
+    <path d="M-20,20 Q-25,-10 -15,-30" stroke="#c060b0" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M-10,15 Q-12,-15 -5,-35" stroke="#d070c0" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M0,15 Q0,-20 5,-40" stroke="#c060b0" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M10,15 Q12,-15 18,-35" stroke="#d070c0" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M20,20 Q25,-10 30,-25" stroke="#c060b0" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="-15" cy="-30" r="4" fill="#e080d0"/>
+    <circle cx="-5" cy="-35" r="4" fill="#e080d0"/>
+    <circle cx="5" cy="-40" r="4" fill="#e080d0"/>
+    <circle cx="18" cy="-35" r="4" fill="#e080d0"/>
+    <circle cx="30" cy="-25" r="4" fill="#e080d0"/>
+  </g>
+
+  <!-- Extra coral right side -->
+  <path d="M1850,1100 Q1860,1020 1880,970 Q1900,920 1890,870 Q1910,840 1895,810" stroke="#ff5577" stroke-width="12" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M1870,1100 Q1885,1030 1910,980 Q1930,940 1920,900" stroke="#ff7799" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Seagrass patches -->
+  <g opacity="0.6" stroke="#4db86a" fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M1200,1095 Q1195,1050 1205,1010"/>
+    <path d="M1210,1095 Q1215,1040 1208,1000"/>
+    <path d="M1220,1095 Q1218,1055 1225,1020"/>
+  </g>
+  <g opacity="0.5" stroke="#4db86a" fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M450,1095 Q445,1060 455,1030"/>
+    <path d="M460,1095 Q465,1055 458,1020"/>
+  </g>
+
+  <!-- Sea urchin -->
+  <g transform="translate(1600,1100)">
+    <circle cx="0" cy="0" r="15" fill="#2a1a40"/>
+    <line x1="0" y1="0" x2="0" y2="-25" stroke="#3a2a55" stroke-width="2"/>
+    <line x1="0" y1="0" x2="15" y2="-20" stroke="#3a2a55" stroke-width="2"/>
+    <line x1="0" y1="0" x2="-15" y2="-20" stroke="#3a2a55" stroke-width="2"/>
+    <line x1="0" y1="0" x2="22" y2="-8" stroke="#3a2a55" stroke-width="2"/>
+    <line x1="0" y1="0" x2="-22" y2="-8" stroke="#3a2a55" stroke-width="2"/>
+    <line x1="0" y1="0" x2="18" y2="12" stroke="#3a2a55" stroke-width="2"/>
+    <line x1="0" y1="0" x2="-18" y2="12" stroke="#3a2a55" stroke-width="2"/>
+  </g>
+
+  <!-- Plankton specks -->
+  <g opacity="0.2" fill="#aaddff">
+    <circle cx="300" cy="200" r="2"/><circle cx="800" cy="350" r="1.5"/>
+    <circle cx="1100" cy="180" r="2"/><circle cx="1500" cy="450" r="1.5"/>
+    <circle cx="400" cy="600" r="2"/><circle cx="950" cy="700" r="1.5"/>
+    <circle cx="1700" cy="250" r="2"/><circle cx="600" cy="800" r="1.5"/>
+    <circle cx="1300" cy="550" r="2"/><circle cx="200" cy="450" r="1.5"/>
+  </g>
+
+  <!-- ==================== FINDABLE OBJECTS ==================== -->
+
+  <!-- 1. RED OCTOPUS: x=10% y=55% w=12% h=15% => x=205 y=751 w=246 h=205 -->
+  <g transform="translate(205,751)">
+    <ellipse cx="123" cy="60" rx="65" ry="50" fill="#cc2222"/>
+    <ellipse cx="123" cy="55" rx="60" ry="45" fill="#dd3333"/>
+    <ellipse cx="105" cy="45" rx="14" ry="16" fill="white"/>
+    <circle cx="108" cy="45" r="8" fill="#222"/>
+    <circle cx="110" cy="43" r="3" fill="white"/>
+    <ellipse cx="145" cy="45" rx="14" ry="16" fill="white"/>
+    <circle cx="148" cy="45" r="8" fill="#222"/>
+    <circle cx="150" cy="43" r="3" fill="white"/>
+    <path d="M112,70 Q125,82 138,70" stroke="#881111" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M70,90 Q50,130 30,160 Q20,175 35,180 Q45,170 55,150 Q70,120 80,95" fill="#cc2222"/>
+    <path d="M85,100 Q70,145 60,175 Q55,190 70,192 Q78,182 85,160 Q95,130 95,105" fill="#dd3333"/>
+    <path d="M105,105 Q95,150 90,180 Q88,198 105,200 Q108,190 110,170 Q115,140 110,110" fill="#cc2222"/>
+    <path d="M130,105 Q135,155 140,185 Q142,200 155,195 Q152,185 148,165 Q140,135 135,110" fill="#dd3333"/>
+    <path d="M155,100 Q170,145 180,175 Q185,190 175,195 Q168,182 160,158 Q150,128 150,100" fill="#cc2222"/>
+    <path d="M170,90 Q190,130 205,160 Q215,175 205,182 Q195,170 185,148 Q172,118 168,92" fill="#dd3333"/>
+    <circle cx="45" cy="165" r="4" fill="#aa1111" opacity="0.6"/>
+    <circle cx="75" cy="178" r="4" fill="#aa1111" opacity="0.6"/>
+    <circle cx="100" cy="185" r="4" fill="#aa1111" opacity="0.6"/>
+    <circle cx="145" cy="180" r="4" fill="#aa1111" opacity="0.6"/>
+    <circle cx="175" cy="170" r="3" fill="#aa1111" opacity="0.6"/>
+    <circle cx="90" cy="55" r="5" fill="#ee5555" opacity="0.5"/>
+    <circle cx="155" cy="50" r="4" fill="#ee5555" opacity="0.5"/>
+    <circle cx="123" cy="30" r="5" fill="#ee5555" opacity="0.5"/>
+  </g>
+
+  <!-- 2. YELLOW SEAHORSE: x=75% y=30% w=8% h=14% => x=1536 y=410 w=164 h=191 -->
+  <g transform="translate(1536,410)">
+    <path d="M80,140 Q75,160 65,170 Q50,185 40,175 Q35,165 45,158 Q55,150 60,140" stroke="#e8c820" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M82,25 Q90,40 88,60 Q86,80 84,100 Q82,120 80,140" stroke="#f0d030" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <line x1="72" y1="50" x2="92" y2="50" stroke="#d4a820" stroke-width="2"/>
+    <line x1="71" y1="60" x2="91" y2="60" stroke="#d4a820" stroke-width="2"/>
+    <line x1="70" y1="70" x2="90" y2="70" stroke="#d4a820" stroke-width="2"/>
+    <line x1="70" y1="80" x2="90" y2="80" stroke="#d4a820" stroke-width="2"/>
+    <line x1="71" y1="90" x2="89" y2="90" stroke="#d4a820" stroke-width="2"/>
+    <line x1="72" y1="100" x2="88" y2="100" stroke="#d4a820" stroke-width="2"/>
+    <line x1="73" y1="110" x2="87" y2="110" stroke="#d4a820" stroke-width="2"/>
+    <line x1="74" y1="120" x2="86" y2="120" stroke="#d4a820" stroke-width="2"/>
+    <ellipse cx="82" cy="22" rx="18" ry="20" fill="#f0d030"/>
+    <path d="M100,22 L130,18 L130,22 L100,25" fill="#e8c020"/>
+    <circle cx="88" cy="16" r="7" fill="white"/>
+    <circle cx="90" cy="16" r="4" fill="#222"/>
+    <circle cx="91" cy="15" r="1.5" fill="white"/>
+    <path d="M72,5 L68,0 L75,4 L78,-2 L82,5 L88,-1 L90,5" fill="#f0d030" stroke="#d4a820" stroke-width="1"/>
+    <path d="M68,50 Q50,40 45,55 Q48,45 55,48 Q60,50 65,55 Q58,52 52,58 Q55,60 68,60" fill="#ffe050" opacity="0.7"/>
+    <path d="M92,55 Q102,50 105,58 Q100,55 95,58" fill="#ffe050" opacity="0.6"/>
+  </g>
+
+  <!-- 3. TREASURE CHEST: x=55% y=75% w=14% h=12% => x=1126 y=1024 w=287 h=164 -->
+  <g transform="translate(1126,1024)">
+    <ellipse cx="143" cy="160" rx="140" ry="15" fill="rgba(0,0,0,0.2)"/>
+    <rect x="10" y="80" width="265" height="80" rx="5" fill="#7a5510"/>
+    <rect x="15" y="85" width="255" height="70" rx="3" fill="#8B6914"/>
+    <line x1="20" y1="100" x2="265" y2="100" stroke="#6a4a08" stroke-width="1" opacity="0.5"/>
+    <line x1="20" y1="120" x2="265" y2="120" stroke="#6a4a08" stroke-width="1" opacity="0.5"/>
+    <line x1="20" y1="140" x2="265" y2="140" stroke="#6a4a08" stroke-width="1" opacity="0.5"/>
+    <path d="M10,80 Q10,30 143,10 Q275,30 275,80" fill="#8B6914" stroke="#6a4a08" stroke-width="2"/>
+    <path d="M20,78 Q20,38 143,20 Q265,38 265,78" fill="#9a7820"/>
+    <rect x="5" y="75" width="275" height="8" rx="2" fill="#c4a030"/>
+    <path d="M15,78 Q15,42 143,25 Q270,42 270,78" fill="none" stroke="#c4a030" stroke-width="6"/>
+    <rect x="128" y="72" width="30" height="20" rx="3" fill="#daa520"/>
+    <circle cx="143" cy="82" r="5" fill="#b8860b"/>
+    <rect x="140" y="82" width="6" height="8" fill="#b8860b"/>
+    <circle cx="80" cy="60" r="12" fill="#ffd700"/>
+    <circle cx="80" cy="60" r="8" fill="#ffed4a"/>
+    <circle cx="110" cy="55" r="12" fill="#ffd700"/>
+    <circle cx="110" cy="55" r="8" fill="#ffed4a"/>
+    <circle cx="170" cy="55" r="12" fill="#ffd700"/>
+    <circle cx="170" cy="55" r="8" fill="#ffed4a"/>
+    <circle cx="200" cy="60" r="12" fill="#ffd700"/>
+    <circle cx="200" cy="60" r="8" fill="#ffed4a"/>
+    <circle cx="140" cy="50" r="10" fill="#ffd700"/>
+    <circle cx="140" cy="50" r="6" fill="#ffed4a"/>
+    <polygon points="95,45 100,35 105,45 100,48" fill="#ff3366"/>
+    <polygon points="155,42 160,32 165,42 160,45" fill="#33ccff"/>
+    <polygon points="185,40 190,30 195,40 190,43" fill="#33ff66"/>
+    <circle cx="30" cy="155" r="8" fill="#ffd700" opacity="0.7"/>
+    <circle cx="260" cy="152" r="7" fill="#ffd700" opacity="0.6"/>
+  </g>
+
+  <!-- 4. PINK STARFISH: x=35% y=82% w=10% h=10% => x=717 y=1119 w=205 h=137 -->
+  <g transform="translate(717,1119)">
+    <polygon points="102,10 115,50 160,50 125,75 138,115 102,90 66,115 79,75 44,50 89,50" fill="#ff69b4"/>
+    <polygon points="102,20 112,50 148,50 120,70 130,105 102,85 74,105 84,70 56,50 92,50" fill="#ff85c8"/>
+    <circle cx="102" cy="55" r="4" fill="#ff4da6" opacity="0.5"/>
+    <circle cx="90" cy="45" r="3" fill="#ff4da6" opacity="0.4"/>
+    <circle cx="115" cy="45" r="3" fill="#ff4da6" opacity="0.4"/>
+    <circle cx="85" cy="70" r="3" fill="#ff4da6" opacity="0.4"/>
+    <circle cx="120" cy="70" r="3" fill="#ff4da6" opacity="0.4"/>
+    <circle cx="95" cy="52" r="4" fill="white"/>
+    <circle cx="96" cy="52" r="2" fill="#222"/>
+    <circle cx="110" cy="52" r="4" fill="white"/>
+    <circle cx="111" cy="52" r="2" fill="#222"/>
+    <path d="M98,60 Q102,65 106,60" stroke="#cc3388" stroke-width="1.5" fill="none"/>
+  </g>
+
+  <!-- 5. CLOWNFISH: x=60% y=40% w=8% h=8% => x=1229 y=546 w=164 h=109 -->
+  <g transform="translate(1229,546)">
+    <ellipse cx="82" cy="55" rx="65" ry="35" fill="#ff6600"/>
+    <ellipse cx="82" cy="55" rx="60" ry="30" fill="#ff8030"/>
+    <path d="M45,25 Q40,55 45,85" stroke="white" stroke-width="10" fill="none"/>
+    <path d="M85,22 Q80,55 85,88" stroke="white" stroke-width="10" fill="none"/>
+    <path d="M125,30 Q120,55 125,80" stroke="white" stroke-width="8" fill="none"/>
+    <path d="M45,25 Q40,55 45,85" stroke="#222" stroke-width="1.5" fill="none"/>
+    <path d="M85,22 Q80,55 85,88" stroke="#222" stroke-width="1.5" fill="none"/>
+    <path d="M125,30 Q120,55 125,80" stroke="#222" stroke-width="1.5" fill="none"/>
+    <path d="M145,40 L164,25 L164,85 L145,70" fill="#ff6600"/>
+    <path d="M148,42 L160,30 L160,80 L148,68" fill="#ff8030"/>
+    <path d="M60,25 Q70,15 85,22" fill="#ff5500" stroke="#222" stroke-width="1"/>
+    <path d="M60,85 Q70,95 80,88" fill="#ff5500" stroke="#222" stroke-width="1"/>
+    <circle cx="35" cy="48" r="10" fill="white"/>
+    <circle cx="37" cy="48" r="6" fill="#222"/>
+    <circle cx="39" cy="46" r="2" fill="white"/>
+    <path d="M18,58 Q22,62 18,65" stroke="#cc4400" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- 6. PURPLE JELLYFISH: x=25% y=15% w=10% h=16% => x=512 y=205 w=205 h=218 -->
+  <g transform="translate(512,205)">
+    <path d="M20,100 Q20,20 102,10 Q185,20 185,100 Q150,110 102,108 Q55,110 20,100" fill="#9944cc" opacity="0.8"/>
+    <path d="M30,95 Q30,30 102,20 Q175,30 175,95 Q145,103 102,100 Q60,103 30,95" fill="#aa55dd" opacity="0.7"/>
+    <path d="M60,80 Q80,50 102,45 Q125,50 145,80" fill="#bb66ee" opacity="0.4"/>
+    <path d="M75,75 Q90,55 102,50 Q115,55 130,75" fill="#cc77ff" opacity="0.3"/>
+    <path d="M20,100 Q30,108 45,98 Q60,108 75,98 Q90,108 102,100 Q115,108 130,98 Q145,108 160,98 Q175,108 185,100" stroke="#8833bb" stroke-width="3" fill="none"/>
+    <path d="M40,105 Q35,140 45,165 Q40,185 50,205" stroke="#9944cc" stroke-width="4" fill="none" opacity="0.7" stroke-linecap="round"/>
+    <path d="M65,108 Q60,145 70,175 Q65,195 70,218" stroke="#aa55dd" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round"/>
+    <path d="M90,108 Q85,150 95,180 Q88,200 92,218" stroke="#9944cc" stroke-width="4" fill="none" opacity="0.7" stroke-linecap="round"/>
+    <path d="M115,108 Q120,150 110,180 Q115,200 112,218" stroke="#aa55dd" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round"/>
+    <path d="M140,108 Q145,145 135,175 Q140,195 135,218" stroke="#9944cc" stroke-width="4" fill="none" opacity="0.7" stroke-linecap="round"/>
+    <path d="M165,105 Q170,140 160,165 Q165,185 155,205" stroke="#aa55dd" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round"/>
+    <path d="M50,102 Q48,120 55,135 Q50,145 55,155" stroke="#bb66ee" stroke-width="2" fill="none" opacity="0.5"/>
+    <path d="M78,108 Q75,128 80,145 Q76,155 80,165" stroke="#bb66ee" stroke-width="2" fill="none" opacity="0.5"/>
+    <path d="M128,108 Q130,128 125,145 Q130,155 125,165" stroke="#bb66ee" stroke-width="2" fill="none" opacity="0.5"/>
+    <path d="M155,102 Q158,120 152,135 Q155,145 150,155" stroke="#bb66ee" stroke-width="2" fill="none" opacity="0.5"/>
+    <circle cx="80" cy="65" r="6" fill="#dd99ff" opacity="0.4"/>
+    <circle cx="125" cy="65" r="6" fill="#dd99ff" opacity="0.4"/>
+    <circle cx="102" cy="45" r="5" fill="#eeddff" opacity="0.3"/>
+  </g>
+
+  <!-- Extra distant coral -->
+  <path d="M1400,1090 Q1410,1040 1430,1010 Q1450,980 1440,950" stroke="#e05070" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <path d="M1420,1090 Q1435,1050 1460,1025" stroke="#d04060" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.4"/>
+</svg>

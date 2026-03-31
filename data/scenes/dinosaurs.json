@@ -1,0 +1,65 @@
+{
+  "id": "dinosaurs",
+  "title": "Dinosaur Valley",
+  "theme": "Dinosaurs",
+  "difficulty": "easy",
+  "imagePath": "/scenes/dinosaurs.svg",
+  "imageWidth": 2048,
+  "imageHeight": 1365,
+  "objects": [
+    {
+      "id": "trex",
+      "name": "T-Rex",
+      "hint": "I'm the king of the dinosaurs with tiny arms!",
+      "x": 60,
+      "y": 20,
+      "width": 16,
+      "height": 25
+    },
+    {
+      "id": "triceratops",
+      "name": "triceratops",
+      "hint": "I have three horns and a big frill on my head!",
+      "x": 15,
+      "y": 50,
+      "width": 14,
+      "height": 18
+    },
+    {
+      "id": "pterodactyl",
+      "name": "pterodactyl",
+      "hint": "I'm flying high in the sky with my leathery wings!",
+      "x": 40,
+      "y": 8,
+      "width": 14,
+      "height": 12
+    },
+    {
+      "id": "stegosaurus",
+      "name": "stegosaurus",
+      "hint": "I have cool plates on my back and spikes on my tail!",
+      "x": 70,
+      "y": 60,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "egg",
+      "name": "dinosaur egg",
+      "hint": "Something is about to hatch from me in the nest!",
+      "x": 35,
+      "y": 78,
+      "width": 8,
+      "height": 10
+    },
+    {
+      "id": "volcano",
+      "name": "erupting volcano",
+      "hint": "I'm hot and bubbly in the background!",
+      "x": 85,
+      "y": 5,
+      "width": 12,
+      "height": 20
+    }
+  ]
+}

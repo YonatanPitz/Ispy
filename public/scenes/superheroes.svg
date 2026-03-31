@@ -1,0 +1,449 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1365">
+  <defs>
+    <linearGradient id="skyH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a237e"/>
+      <stop offset="30%" stop-color="#283593"/>
+      <stop offset="60%" stop-color="#3949ab"/>
+      <stop offset="100%" stop-color="#5c6bc0"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff9c4" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#fff9c4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="2048" height="1365" fill="url(#skyH)"/>
+
+  <!-- Stars -->
+  <g fill="#fff">
+    <circle cx="100" cy="50" r="2" opacity="0.7"/>
+    <circle cx="300" cy="30" r="1.5" opacity="0.5"/>
+    <circle cx="500" cy="70" r="2" opacity="0.6"/>
+    <circle cx="750" cy="20" r="1.5" opacity="0.7"/>
+    <circle cx="1000" cy="40" r="2" opacity="0.5"/>
+    <circle cx="1250" cy="60" r="1.5" opacity="0.6"/>
+    <circle cx="1500" cy="25" r="2" opacity="0.7"/>
+    <circle cx="1700" cy="55" r="1.5" opacity="0.5"/>
+    <circle cx="1900" cy="35" r="2" opacity="0.6"/>
+    <circle cx="200" cy="120" r="1" opacity="0.4"/>
+    <circle cx="850" cy="100" r="1.5" opacity="0.5"/>
+    <circle cx="1400" cy="110" r="1" opacity="0.4"/>
+    <circle cx="600" cy="45" r="1" opacity="0.5"/>
+    <circle cx="1100" cy="80" r="1.5" opacity="0.4"/>
+    <circle cx="1600" cy="70" r="1" opacity="0.6"/>
+    <circle cx="400" cy="90" r="1.5" opacity="0.3"/>
+    <circle cx="1800" cy="45" r="1" opacity="0.5"/>
+  </g>
+  <!-- Twinkling stars -->
+  <g fill="#e3f2fd" opacity="0.5">
+    <path d="M350,65 L353,60 L356,65 L353,70Z"/>
+    <path d="M1150,50 L1153,45 L1156,50 L1153,55Z"/>
+    <path d="M1850,90 L1853,85 L1856,90 L1853,95Z"/>
+  </g>
+
+  <!-- Moon -->
+  <circle cx="1800" cy="120" r="50" fill="#fff9c4" opacity="0.8"/>
+  <circle cx="1815" cy="115" r="45" fill="#1a237e" opacity="0.3"/>
+  <!-- Moon craters -->
+  <circle cx="1790" cy="110" r="5" fill="#eeeecc" opacity="0.3"/>
+  <circle cx="1810" cy="130" r="7" fill="#eeeecc" opacity="0.2"/>
+
+  <!-- Buildings (background skyline) -->
+  <rect x="0" y="400" width="160" height="965" fill="#37474f"/>
+  <rect x="5" y="420" width="40" height="945" fill="#455a64"/>
+  <rect x="180" y="300" width="200" height="1065" fill="#263238"/>
+  <rect x="400" y="500" width="140" height="865" fill="#37474f"/>
+  <rect x="560" y="350" width="180" height="1015" fill="#455a64"/>
+  <rect x="760" y="450" width="150" height="915" fill="#37474f"/>
+  <rect x="930" y="280" width="200" height="1085" fill="#263238"/>
+  <rect x="1150" y="420" width="160" height="945" fill="#37474f"/>
+  <rect x="1330" y="350" width="190" height="1015" fill="#455a64"/>
+  <rect x="1540" y="500" width="140" height="865" fill="#37474f"/>
+  <rect x="1700" y="300" width="180" height="1065" fill="#263238"/>
+  <rect x="1900" y="400" width="148" height="965" fill="#37474f"/>
+
+  <!-- Building tops/details -->
+  <rect x="80" y="395" width="5" height="30" fill="#546e7a"/>
+  <rect x="280" y="290" width="4" height="20" fill="#f44336" opacity="0.8"/>
+  <rect x="640" y="340" width="5" height="25" fill="#546e7a"/>
+  <rect x="1020" y="270" width="4" height="20" fill="#f44336" opacity="0.8"/>
+  <rect x="1790" y="290" width="4" height="20" fill="#f44336" opacity="0.8"/>
+
+  <!-- Windows (lit up) -->
+  <g fill="#ffeb3b" opacity="0.6">
+    <rect x="25" y="440" width="15" height="20" rx="2"/>
+    <rect x="55" y="440" width="15" height="20" rx="2"/>
+    <rect x="25" y="480" width="15" height="20" rx="2"/>
+    <rect x="55" y="480" width="15" height="20" rx="2"/>
+    <rect x="25" y="520" width="15" height="20" rx="2"/>
+    <rect x="55" y="520" width="15" height="20" rx="2"/>
+    <rect x="200" y="320" width="20" height="25" rx="2"/>
+    <rect x="240" y="320" width="20" height="25" rx="2"/>
+    <rect x="280" y="320" width="20" height="25" rx="2"/>
+    <rect x="320" y="320" width="20" height="25" rx="2"/>
+    <rect x="200" y="370" width="20" height="25" rx="2"/>
+    <rect x="240" y="370" width="20" height="25" rx="2"/>
+    <rect x="280" y="370" width="20" height="25" rx="2"/>
+    <rect x="320" y="370" width="20" height="25" rx="2"/>
+    <rect x="200" y="420" width="20" height="25" rx="2"/>
+    <rect x="280" y="420" width="20" height="25" rx="2"/>
+    <rect x="580" y="370" width="18" height="22" rx="2"/>
+    <rect x="615" y="370" width="18" height="22" rx="2"/>
+    <rect x="650" y="370" width="18" height="22" rx="2"/>
+    <rect x="580" y="410" width="18" height="22" rx="2"/>
+    <rect x="615" y="410" width="18" height="22" rx="2"/>
+    <rect x="650" y="410" width="18" height="22" rx="2"/>
+    <rect x="580" y="450" width="18" height="22" rx="2"/>
+    <rect x="650" y="450" width="18" height="22" rx="2"/>
+    <rect x="950" y="300" width="20" height="25" rx="2"/>
+    <rect x="990" y="300" width="20" height="25" rx="2"/>
+    <rect x="1030" y="300" width="20" height="25" rx="2"/>
+    <rect x="1070" y="300" width="20" height="25" rx="2"/>
+    <rect x="950" y="350" width="20" height="25" rx="2"/>
+    <rect x="990" y="350" width="20" height="25" rx="2"/>
+    <rect x="1030" y="350" width="20" height="25" rx="2"/>
+    <rect x="1070" y="350" width="20" height="25" rx="2"/>
+    <rect x="950" y="400" width="20" height="25" rx="2"/>
+    <rect x="1030" y="400" width="20" height="25" rx="2"/>
+    <rect x="1350" y="370" width="18" height="22" rx="2"/>
+    <rect x="1385" y="370" width="18" height="22" rx="2"/>
+    <rect x="1420" y="370" width="18" height="22" rx="2"/>
+    <rect x="1455" y="370" width="18" height="22" rx="2"/>
+    <rect x="1350" y="410" width="18" height="22" rx="2"/>
+    <rect x="1420" y="410" width="18" height="22" rx="2"/>
+    <rect x="1720" y="320" width="20" height="25" rx="2"/>
+    <rect x="1760" y="320" width="20" height="25" rx="2"/>
+    <rect x="1800" y="320" width="20" height="25" rx="2"/>
+    <rect x="1840" y="320" width="20" height="25" rx="2"/>
+    <rect x="1720" y="370" width="20" height="25" rx="2"/>
+    <rect x="1800" y="370" width="20" height="25" rx="2"/>
+    <rect x="1840" y="370" width="20" height="25" rx="2"/>
+    <rect x="1170" y="440" width="18" height="22" rx="2"/>
+    <rect x="1200" y="440" width="18" height="22" rx="2"/>
+    <rect x="1230" y="440" width="18" height="22" rx="2"/>
+    <rect x="1260" y="440" width="18" height="22" rx="2"/>
+    <rect x="1170" y="480" width="18" height="22" rx="2"/>
+    <rect x="1230" y="480" width="18" height="22" rx="2"/>
+    <rect x="1920" y="420" width="15" height="20" rx="2"/>
+    <rect x="1945" y="420" width="15" height="20" rx="2"/>
+    <rect x="1920" y="460" width="15" height="20" rx="2"/>
+  </g>
+  <!-- Dark windows -->
+  <g fill="#1a237e" opacity="0.5">
+    <rect x="240" y="420" width="20" height="25" rx="2"/>
+    <rect x="320" y="420" width="20" height="25" rx="2"/>
+    <rect x="615" y="450" width="18" height="22" rx="2"/>
+    <rect x="990" y="400" width="20" height="25" rx="2"/>
+    <rect x="1070" y="400" width="20" height="25" rx="2"/>
+    <rect x="1385" y="410" width="18" height="22" rx="2"/>
+    <rect x="1455" y="410" width="18" height="22" rx="2"/>
+    <rect x="1760" y="370" width="20" height="25" rx="2"/>
+  </g>
+
+  <!-- More windows lower on buildings -->
+  <g fill="#ffeb3b" opacity="0.45">
+    <rect x="25" y="600" width="15" height="20" rx="2"/>
+    <rect x="55" y="600" width="15" height="20" rx="2"/>
+    <rect x="200" y="500" width="20" height="25" rx="2"/>
+    <rect x="320" y="500" width="20" height="25" rx="2"/>
+    <rect x="580" y="530" width="18" height="22" rx="2"/>
+    <rect x="650" y="530" width="18" height="22" rx="2"/>
+    <rect x="780" y="480" width="18" height="22" rx="2"/>
+    <rect x="810" y="480" width="18" height="22" rx="2"/>
+    <rect x="950" y="460" width="20" height="25" rx="2"/>
+    <rect x="1030" y="460" width="20" height="25" rx="2"/>
+  </g>
+
+  <!-- Street/ground -->
+  <rect x="0" y="1100" width="2048" height="265" fill="#424242"/>
+  <rect x="0" y="1095" width="2048" height="10" fill="#616161"/>
+  <!-- Sidewalk -->
+  <rect x="0" y="1095" width="2048" height="30" fill="#757575"/>
+
+  <!-- Road markings -->
+  <g fill="#ffd54f">
+    <rect x="100" y="1200" width="80" height="8" rx="2"/>
+    <rect x="300" y="1200" width="80" height="8" rx="2"/>
+    <rect x="500" y="1200" width="80" height="8" rx="2"/>
+    <rect x="700" y="1200" width="80" height="8" rx="2"/>
+    <rect x="900" y="1200" width="80" height="8" rx="2"/>
+    <rect x="1100" y="1200" width="80" height="8" rx="2"/>
+    <rect x="1300" y="1200" width="80" height="8" rx="2"/>
+    <rect x="1500" y="1200" width="80" height="8" rx="2"/>
+    <rect x="1700" y="1200" width="80" height="8" rx="2"/>
+    <rect x="1900" y="1200" width="80" height="8" rx="2"/>
+  </g>
+
+  <!-- Street lamps -->
+  <g>
+    <rect x="460" y="900" width="8" height="200" fill="#78909c"/>
+    <circle cx="464" cy="895" r="20" fill="url(#lampGlow)"/>
+    <circle cx="464" cy="895" r="8" fill="#ffeb3b"/>
+    <rect x="1300" y="850" width="8" height="250" fill="#78909c"/>
+    <circle cx="1304" cy="845" r="20" fill="url(#lampGlow)"/>
+    <circle cx="1304" cy="845" r="8" fill="#ffeb3b"/>
+  </g>
+
+  <!-- Cars on street -->
+  <g transform="translate(600, 1120)">
+    <rect x="0" y="15" width="100" height="35" rx="5" fill="#f44336"/>
+    <rect x="15" y="0" width="70" height="25" rx="8" fill="#e53935"/>
+    <circle cx="20" cy="50" r="12" fill="#333"/>
+    <circle cx="80" cy="50" r="12" fill="#333"/>
+    <rect x="25" y="5" width="25" height="15" rx="3" fill="#bbdefb" opacity="0.7"/>
+    <rect x="55" y="5" width="22" height="15" rx="3" fill="#bbdefb" opacity="0.7"/>
+  </g>
+  <g transform="translate(1500, 1130)">
+    <rect x="0" y="10" width="80" height="30" rx="5" fill="#2196f3"/>
+    <rect x="10" y="0" width="55" height="20" rx="6" fill="#1976d2"/>
+    <circle cx="15" cy="40" r="10" fill="#333"/>
+    <circle cx="65" cy="40" r="10" fill="#333"/>
+    <rect x="18" y="3" width="20" height="12" rx="2" fill="#bbdefb" opacity="0.7"/>
+    <rect x="42" y="3" width="18" height="12" rx="2" fill="#bbdefb" opacity="0.7"/>
+  </g>
+  <!-- Parked taxi -->
+  <g transform="translate(200, 1125)">
+    <rect x="0" y="12" width="90" height="32" rx="5" fill="#ffd54f"/>
+    <rect x="12" y="0" width="60" height="22" rx="7" fill="#ffca28"/>
+    <circle cx="18" cy="44" r="10" fill="#333"/>
+    <circle cx="72" cy="44" r="10" fill="#333"/>
+    <rect x="20" y="3" width="22" height="13" rx="2" fill="#bbdefb" opacity="0.7"/>
+    <rect x="46" y="3" width="20" height="13" rx="2" fill="#bbdefb" opacity="0.7"/>
+  </g>
+
+  <!-- Fire hydrant -->
+  <g transform="translate(850, 1060)">
+    <rect x="0" y="0" width="20" height="35" rx="3" fill="#f44336"/>
+    <rect x="-5" y="5" width="30" height="8" rx="2" fill="#d32f2f"/>
+    <circle cx="10" cy="0" r="8" fill="#e53935"/>
+  </g>
+
+  <!-- Trash can -->
+  <g transform="translate(1100, 1060)">
+    <rect x="0" y="5" width="25" height="30" rx="2" fill="#616161"/>
+    <rect x="-2" y="0" width="29" height="8" rx="3" fill="#757575"/>
+  </g>
+
+  <!-- Manhole cover -->
+  <ellipse cx="900" cy="1250" rx="25" ry="8" fill="#555" stroke="#444" stroke-width="2"/>
+
+  <!-- Searchlight beams -->
+  <g opacity="0.08">
+    <polygon points="1024,1100 900,0 1148,0" fill="#fff"/>
+  </g>
+  <g opacity="0.05">
+    <polygon points="500,1100 350,0 650,0" fill="#fff"/>
+  </g>
+
+  <!-- Bat signal in clouds (fun detail) -->
+  <g opacity="0.15" transform="translate(1400,50)">
+    <ellipse cx="0" cy="0" rx="60" ry="40" fill="#fff"/>
+    <path d="M-20,-5 Q-10,-15 0,-5 Q10,-15 20,-5 Q15,5 10,10 L0,15 L-10,10 Q-15,5 -20,-5" fill="#1a237e"/>
+  </g>
+
+  <!-- ==================== FINDABLE OBJECTS ==================== -->
+
+  <!-- 1. FLYING HERO: x=45% y=8% w=12% h=14% => x=922 y=109 w=246 h=191 -->
+  <g transform="translate(922,109)">
+    <!-- Speed lines -->
+    <line x1="250" y1="95" x2="200" y2="95" stroke="#fff" stroke-width="2" opacity="0.5"/>
+    <line x1="240" y1="110" x2="195" y2="110" stroke="#fff" stroke-width="2" opacity="0.4"/>
+    <line x1="245" y1="80" x2="205" y2="80" stroke="#fff" stroke-width="1.5" opacity="0.3"/>
+    <!-- Cape -->
+    <path d="M120,80 Q180,70 200,100 Q180,120 130,115 Q115,100 120,80" fill="#e53935"/>
+    <path d="M125,85 Q170,78 190,100 Q175,115 130,110" fill="#ef5350" opacity="0.6"/>
+    <!-- Body -->
+    <ellipse cx="110" cy="95" rx="40" ry="22" fill="#1565c0"/>
+    <!-- Head -->
+    <circle cx="75" cy="85" r="20" fill="#ffcc80"/>
+    <!-- Mask -->
+    <path d="M58,82 Q75,75 92,82" fill="#1565c0"/>
+    <!-- Eyes -->
+    <circle cx="68" cy="82" r="4" fill="#fff"/>
+    <circle cx="82" cy="82" r="4" fill="#fff"/>
+    <circle cx="69" cy="82" r="2" fill="#333"/>
+    <circle cx="83" cy="82" r="2" fill="#333"/>
+    <!-- Hair -->
+    <path d="M58,75 Q65,65 78,68 Q90,65 92,75" fill="#333"/>
+    <!-- Fist forward -->
+    <circle cx="55" cy="92" r="8" fill="#ffcc80"/>
+    <!-- Belt -->
+    <rect x="90" y="90" width="40" height="8" rx="2" fill="#ffd54f"/>
+    <!-- Belt buckle -->
+    <circle cx="110" cy="94" r="4" fill="#ff8f00"/>
+    <!-- Legs -->
+    <path d="M130,100 Q150,115 165,130" stroke="#e53935" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <path d="M125,108 Q140,120 150,140" stroke="#e53935" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <!-- Boots -->
+    <circle cx="165" cy="130" r="8" fill="#ffd54f"/>
+    <circle cx="150" cy="140" r="8" fill="#ffd54f"/>
+    <!-- Logo on chest -->
+    <polygon points="105,88 110,82 115,88 110,95" fill="#ffd54f"/>
+  </g>
+
+  <!-- 2. HERO'S SHIELD: x=20% y=45% w=8% h=10% => x=410 y=614 w=164 h=137 -->
+  <g transform="translate(410,614)">
+    <circle cx="82" cy="68" r="60" fill="#1565c0"/>
+    <circle cx="82" cy="68" r="48" fill="#e53935"/>
+    <circle cx="82" cy="68" r="35" fill="#1565c0"/>
+    <circle cx="82" cy="68" r="22" fill="#e53935"/>
+    <!-- Star -->
+    <polygon points="82,50 87,62 100,62 90,70 93,83 82,74 71,83 74,70 64,62 77,62" fill="#fff"/>
+    <!-- Shine -->
+    <path d="M45,40 Q55,35 50,50" fill="#fff" opacity="0.3"/>
+    <!-- Strap shadow -->
+    <path d="M82,10 Q60,30 50,68 Q60,106 82,126" stroke="#0d47a1" stroke-width="3" fill="none" opacity="0.3"/>
+  </g>
+
+  <!-- 3. SNEAKY VILLAIN: x=80% y=35% w=10% h=18% => x=1638 y=478 w=205 h=246 -->
+  <g transform="translate(1638,478)">
+    <!-- Body peeking from behind building -->
+    <rect x="80" y="50" width="60" height="120" rx="5" fill="#4a148c"/>
+    <rect x="85" y="55" width="50" height="110" rx="3" fill="#6a1b9a" opacity="0.5"/>
+    <!-- Head -->
+    <circle cx="110" cy="35" r="28" fill="#e0e0e0"/>
+    <!-- Hood/helmet -->
+    <path d="M82,30 Q110,0 138,30 Q135,15 110,5 Q85,15 82,30" fill="#4a148c"/>
+    <!-- Evil eyes -->
+    <circle cx="100" cy="32" r="6" fill="#fff"/>
+    <circle cx="120" cy="32" r="6" fill="#fff"/>
+    <circle cx="101" cy="33" r="3" fill="#f44336"/>
+    <circle cx="121" cy="33" r="3" fill="#f44336"/>
+    <!-- Evil eyebrows -->
+    <path d="M94,26 L106,28" stroke="#333" stroke-width="2"/>
+    <path d="M126,28 L114,26" stroke="#333" stroke-width="2"/>
+    <!-- Evil grin -->
+    <path d="M95,48 Q110,58 125,48" fill="none" stroke="#333" stroke-width="2.5"/>
+    <!-- Hands rubbing -->
+    <circle cx="90" cy="150" r="10" fill="#e0e0e0"/>
+    <circle cx="130" cy="150" r="10" fill="#e0e0e0"/>
+    <!-- Cape -->
+    <path d="M80,50 Q60,80 65,170 Q70,200 60,240" fill="#311b92" opacity="0.7"/>
+    <path d="M140,50 Q160,80 155,170 Q150,200 160,240" fill="#311b92" opacity="0.7"/>
+    <!-- Belt with skull -->
+    <rect x="82" y="110" width="56" height="10" rx="2" fill="#333"/>
+    <circle cx="110" cy="115" r="6" fill="#bbb"/>
+    <circle cx="107" cy="113" r="1.5" fill="#333"/>
+    <circle cx="113" cy="113" r="1.5" fill="#333"/>
+  </g>
+
+  <!-- 4. LOST CAPE: x=55% y=65% w=10% h=12% => x=1126 y=887 w=205 h=164 -->
+  <g transform="translate(1126,887)">
+    <path d="M10,10 Q80,-15 160,10 Q180,50 165,110 Q140,140 110,155 Q70,148 40,120 Q15,80 10,10" fill="#e53935"/>
+    <path d="M20,15 Q80,-5 150,15 Q168,48 155,100 Q135,128 105,140 Q72,133 48,108 Q25,72 20,15" fill="#ef5350"/>
+    <!-- Wrinkle lines -->
+    <path d="M50,30 Q70,55 60,90" stroke="#c62828" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <path d="M95,25 Q105,50 100,80" stroke="#c62828" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <path d="M130,35 Q135,60 125,85" stroke="#c62828" stroke-width="1" fill="none" opacity="0.4"/>
+    <!-- Clasp -->
+    <circle cx="85" cy="10" r="10" fill="#ffd54f"/>
+    <circle cx="85" cy="10" r="5" fill="#ff8f00"/>
+    <!-- "S" on clasp -->
+    <text x="85" y="14" text-anchor="middle" font-size="8" fill="#fff" font-weight="bold" font-family="sans-serif">S</text>
+  </g>
+
+  <!-- 5. CAT IN A TREE: x=10% y=25% w=8% h=10% => x=205 y=341 w=164 h=137 -->
+  <g transform="translate(205,341)">
+    <!-- Tree trunk -->
+    <rect x="60" y="40" width="22" height="100" fill="#5d4037"/>
+    <rect x="65" y="40" width="12" height="100" fill="#6d4c41" opacity="0.5"/>
+    <!-- Branch -->
+    <path d="M71,60 Q100,50 120,55" stroke="#5d4037" stroke-width="8" fill="none"/>
+    <!-- Leaves/foliage -->
+    <circle cx="71" cy="20" r="40" fill="#2e7d32"/>
+    <circle cx="45" cy="30" r="32" fill="#388e3c"/>
+    <circle cx="95" cy="25" r="28" fill="#43a047"/>
+    <circle cx="110" cy="40" r="22" fill="#388e3c"/>
+    <circle cx="30" cy="20" r="20" fill="#43a047"/>
+    <!-- Cat body -->
+    <ellipse cx="68" cy="38" rx="18" ry="14" fill="#ff8f00"/>
+    <!-- Cat head -->
+    <ellipse cx="68" cy="24" rx="13" ry="11" fill="#ff8f00"/>
+    <!-- Cat ears -->
+    <polygon points="57,16 60,5 64,18" fill="#ff8f00"/>
+    <polygon points="72,16 76,5 79,18" fill="#ff8f00"/>
+    <polygon points="58,17 61,8 63,18" fill="#ffb74d"/>
+    <polygon points="73,17 77,8 78,18" fill="#ffb74d"/>
+    <!-- Cat eyes -->
+    <circle cx="62" cy="22" r="3.5" fill="#fff"/>
+    <circle cx="74" cy="22" r="3.5" fill="#fff"/>
+    <circle cx="62" cy="22" r="1.8" fill="#333"/>
+    <circle cx="74" cy="22" r="1.8" fill="#333"/>
+    <!-- Cat nose -->
+    <circle cx="68" cy="27" r="1.5" fill="#d84315"/>
+    <!-- Cat mouth -->
+    <path d="M66,29 Q68,31 70,29" stroke="#d84315" stroke-width="0.8" fill="none"/>
+    <!-- Tail -->
+    <path d="M85,38 Q95,28 90,15" stroke="#ff8f00" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <!-- Paws hanging -->
+    <ellipse cx="55" cy="50" rx="5" ry="4" fill="#ff8f00"/>
+    <ellipse cx="80" cy="50" rx="5" ry="4" fill="#ff8f00"/>
+  </g>
+
+  <!-- 6. FRIENDLY ROBOT: x=35% y=70% w=10% h=15% => x=717 y=956 w=205 h=205 -->
+  <g transform="translate(717,956)">
+    <!-- Body -->
+    <rect x="40" y="60" width="120" height="100" rx="10" fill="#78909c"/>
+    <rect x="50" y="70" width="100" height="80" rx="5" fill="#90a4ae"/>
+    <!-- Head -->
+    <rect x="55" y="10" width="90" height="50" rx="10" fill="#78909c"/>
+    <rect x="62" y="15" width="76" height="40" rx="6" fill="#90a4ae"/>
+    <!-- Antenna -->
+    <line x1="100" y1="10" x2="100" y2="-10" stroke="#78909c" stroke-width="4"/>
+    <circle cx="100" cy="-14" r="8" fill="#4fc3f7"/>
+    <circle cx="100" cy="-14" r="4" fill="#81d4fa" opacity="0.8"/>
+    <!-- Eyes -->
+    <circle cx="82" cy="32" r="10" fill="#4fc3f7"/>
+    <circle cx="118" cy="32" r="10" fill="#4fc3f7"/>
+    <circle cx="82" cy="32" r="5" fill="#0288d1"/>
+    <circle cx="118" cy="32" r="5" fill="#0288d1"/>
+    <!-- Eyebrow plates -->
+    <rect x="72" y="20" width="20" height="4" rx="2" fill="#546e7a"/>
+    <rect x="108" y="20" width="20" height="4" rx="2" fill="#546e7a"/>
+    <!-- Mouth -->
+    <rect x="80" y="45" width="40" height="5" rx="2" fill="#4fc3f7"/>
+    <!-- Chest panel -->
+    <rect x="70" y="80" width="60" height="40" rx="5" fill="#546e7a"/>
+    <circle cx="85" cy="95" r="5" fill="#f44336"/>
+    <circle cx="100" cy="95" r="5" fill="#4caf50"/>
+    <circle cx="115" cy="95" r="5" fill="#2196f3"/>
+    <rect x="78" y="108" width="44" height="6" rx="2" fill="#ffd54f"/>
+    <!-- Arms -->
+    <rect x="15" y="70" width="25" height="15" rx="5" fill="#78909c"/>
+    <rect x="0" y="75" width="20" height="30" rx="8" fill="#90a4ae"/>
+    <rect x="160" y="70" width="25" height="15" rx="5" fill="#78909c"/>
+    <rect x="180" y="75" width="20" height="30" rx="8" fill="#90a4ae"/>
+    <!-- Hands -->
+    <circle cx="10" cy="110" r="10" fill="#78909c"/>
+    <circle cx="190" cy="110" r="10" fill="#78909c"/>
+    <!-- Fingers on one hand (waving) -->
+    <rect x="4" y="98" width="4" height="8" rx="2" fill="#78909c"/>
+    <rect x="10" y="96" width="4" height="10" rx="2" fill="#78909c"/>
+    <rect x="16" y="98" width="4" height="8" rx="2" fill="#78909c"/>
+    <!-- Legs -->
+    <rect x="60" y="160" width="25" height="35" rx="5" fill="#78909c"/>
+    <rect x="115" y="160" width="25" height="35" rx="5" fill="#78909c"/>
+    <!-- Feet -->
+    <rect x="50" y="190" width="45" height="12" rx="5" fill="#546e7a"/>
+    <rect x="105" y="190" width="45" height="12" rx="5" fill="#546e7a"/>
+    <!-- Heart on chest -->
+    <path d="M95,82 Q92,78 88,82 Q85,86 95,92 Q105,86 102,82 Q98,78 95,82" fill="#e91e63" opacity="0.6"/>
+  </g>
+
+  <!-- Extra background details -->
+  <!-- Bird on building -->
+  <g transform="translate(1150,415)" opacity="0.6">
+    <ellipse cx="0" cy="0" rx="6" ry="4" fill="#555"/>
+    <circle cx="-4" cy="-3" r="3" fill="#555"/>
+    <path d="M-6,-5 L-8,-4" stroke="#ff8f00" stroke-width="1.5"/>
+  </g>
+
+  <!-- Graffiti star on building -->
+  <polygon points="780,520 785,510 790,520 785,530" fill="#ff5722" opacity="0.4"/>
+  <polygon points="1560,570 1565,560 1570,570 1565,580" fill="#4fc3f7" opacity="0.3"/>
+
+  <!-- Power lines -->
+  <path d="M460,895 Q600,910 740,900" stroke="#444" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M1300,845 Q1500,860 1700,850" stroke="#444" stroke-width="1.5" fill="none" opacity="0.4"/>
+</svg>
